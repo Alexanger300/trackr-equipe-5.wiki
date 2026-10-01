@@ -14,4 +14,4 @@ Wiki - page Home
 2. Une issue = une personne assignée.
 3. Bloqué plus de 5 min en séance ou 30 min seul : message en 4 lignes dans l'issue.
 4. Une demande de revue reçoit une réponse dans la demi-journée.
-5. Avoir le permis de conduire
+5. prévenir les collaborateurs avant un quoiqu'onques push  
